@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cloud Computing Deployment Demo by sidra and farwah</title>
+    <title>Cloud Computing Deployment Demo by Sidra and Farwah</title>
+
     <style>
         body {
             font-family: Arial, Helvetica, sans-serif;
@@ -12,22 +14,26 @@
             margin: 0;
             padding: 0;
         }
+
         header {
-            background-color: #0078d4;
+            background-color: #004578;
             color: white;
-            padding: 20px;
+            padding: 25px;
             text-align: center;
         }
+
         header h1 {
             margin: 0;
             font-size: 1.6rem;
         }
+
         main {
             max-width: 700px;
             margin: 40px auto;
             padding: 0 20px;
             text-align: center;
         }
+
         .status-box {
             display: inline-block;
             margin-top: 25px;
@@ -38,28 +44,43 @@
             box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
             font-size: 1.1rem;
         }
+
         .status-running {
             color: #38a169;
             font-weight: bold;
         }
+
+        .deployment-message {
+            margin-top: 25px;
+            font-size: 0.95rem;
+            color: #4a5568;
+        }
     </style>
 </head>
+
 <body>
     <header>
-        <h1>Cloud Computing Deployment Demo by sidra and farwah</h1>
+        <h1>Cloud Computing Deployment Demo by Sidra and Farwah</h1>
+        <p>Our Application on Microsoft Azure</p>
     </header>
 
     <main>
-        <h2>Farwah and Sidra's application</h2>
+        <h2>Farwah and Sidra's Application</h2>
+
         <p>
             This is a simple web application created for a Cloud Computing lab.
             It is built with Python and Flask and is deployed to Microsoft Azure
-            App Service using GitHub Actions.
+            App Service using GitHub Actions. 
+            It was already deployed to Azure but this change is made to show continuous deployment.
         </p>
 
         <div class="status-box">
             Application Status: <span class="status-running">Running</span>
         </div>
+
+        <p class="deployment-message">
+            Updated successfully! This page demonstrates continuous deployment.
+        </p>
     </main>
 </body>
 </html>
